@@ -1,0 +1,6 @@
+{
+  "name": "靜刻 JingKe",
+  "description": "靜刻 JingKe — 結合番茄鐘深度專注、分心 App 防護鎖定、英文多益字彙與日文五十音測驗的沉靜系學習應用程式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
